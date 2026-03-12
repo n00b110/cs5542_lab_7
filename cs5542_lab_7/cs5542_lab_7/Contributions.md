@@ -10,7 +10,7 @@
 - Checked the repository against the assignment requirements to verify that the required technical components were included
 - Helped document how the project should be run and what files are responsible for each part of the workflow
 
-### [Partner Name]
+### Immanuel Olaoye
 - Helped set up the config-driven structure of the project through `configs/config.yaml`
 - Worked on organizing the source code layout in `src/`, including `main.py`, `pipeline.py`, and `utils.py`
 - Helped define the smoke test structure in `tests/test_smoke.py`
